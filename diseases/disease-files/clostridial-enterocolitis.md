@@ -1,4 +1,4 @@
-Caused by: Clostridium perfringens and/or Clostridium difficile
+Caused by: Clostridium perfringens Type A and/or Clostridium difficile
 
 **Affects:** Horses and foals (newborn foals predominantly)
 
@@ -33,9 +33,5 @@ Common causes of enterocolitis in horses and foals - cannot be clinically distin
   - Samples delivered directly or shipped overnight chilled (not frozen) on ice
 
 - Positive culture for C. perfringens/difficile must be confirmed by identification of toxins/genes (non-pathogenic serovars are common)
-
-**Notifiable / Controlled Disease:** Information not found
-
-**Zoonosis:** Information not found
 
 **Note:** Mortality rate is high, especially with C. perfringens type C

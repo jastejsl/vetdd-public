@@ -1,16 +1,27 @@
 name: Notify VetDD on Feedback Merge
 
+# Place this workflow in the public feedback repository:
+#   jastejsl/vetdd-public/.github/workflows/notify-vetdd-on-merge.yml
+#
+# When a pull request or commit modifying disease, syndrome, or pathology
+# markdown files is merged into `main`, this workflow sends a
+# `repository_dispatch` event to the private VetDD repository to automatically
+# sync changes into Notion, Supabase, and the VetDD repository data snapshot.
+#
+# Copy this file into jastejsl/vetdd-public/.github/workflows/ and keep the
+# student-summaries paths in sync with that repo's layout.
+
 on:
   push:
     branches:
       - main
     paths:
-      - 'diseases/disease-files/**'
-      - 'syndromes/syndrome-files/**'
-      - 'pathology/organ-path/**'
-      - 'pathology/gen-path/**'
-      - 'parasitology/**'
-      - 'toxicology/**'
+      - 'student-summaries/diseases/disease-files/**'
+      - 'student-summaries/syndromes/syndrome-files/**'
+      - 'student-summaries/pathology/organ-path/**'
+      - 'student-summaries/pathology/gen-path/**'
+      - 'student-summaries/parasitology/existing files/**'
+      - 'student-summaries/toxicology/existing files/**'
 
 jobs:
   dispatch-reverse-sync:

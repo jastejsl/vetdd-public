@@ -7,9 +7,7 @@
 3-host tick
 
 - Larvae on feet, legs and muzzle
-
 - Nymphs on feet, legs, groin, sternum and neck
-
 - Adults on hairless regions under tail, perineum, udder and teats, prepuce and axilla
 
 **Primary Organ System:** Cardiovascular / CNS (via *Ehrlichia ruminantium*)
@@ -20,7 +18,10 @@
 
 **Identification tips:** 3-host ornate bont tick; colourful pattern on scutum; adults on perineum and udder; long mouthparts causing abscesses; major vector of *Ehrlichia ruminantium* (Heartwater)
 
-**Carrier of:** *Ehrlichia ruminantium* (Heartwater)
+**Carrier of:** 
+
+- *Ehrlichia ruminantium* (heartwater) — principal southern African Amblyomma vector
+- *Amblyomma variegatum* (tropical bont tick) is the main heartwater vector elsewhere in Africa
 
 **Clinical Signs:**
 
@@ -29,7 +30,6 @@
   - Nervous signs (circling, high-stepping, chewing movements, convulsions)
   - Hydropericardium and hydrothorax
   - Sudden death
-
 - Secondary: abscesses and screwworm infestation at mouthpart attachment wounds
 
 **Pathological signs:**
@@ -48,9 +48,7 @@
 **Diagnosis:**
 
 - Pathology
-
 - Identification of bont tick
-
 - Check concurrent disease diagnostics
 
 **Lab Findings**:

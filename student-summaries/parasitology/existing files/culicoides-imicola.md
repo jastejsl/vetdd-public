@@ -1,45 +1,36 @@
-**Common names:** Midge; Biting midge
+**Common names:** Midge; biting midge
 
-**Affects:** Sheep (Bluetongue virus); horses (African Horse Sickness); cattle
+**Affects:** Sheep (bluetongue); horses (African horse sickness; equine encephalosis); cattle and other livestock as virus hosts/amplifiers
 
-Smallest blood-sucking fly of veterinary importance; nocturnal feeder; cannot bite through clothing; found in frost-free areas and warm summer rainfall regions.
+Smallest blood-sucking flies of major veterinary importance; nocturnal feeders; cannot bite through clothing; frost-free / warm summer-rainfall regions.
 
-**Primary Organ System:** Integument / haematopoietic
+**Primary Organ System:** Integument / haematopoietic (as vector)
 
-**Secondary Organ System:** Respiratory; musculoskeletal
+**Secondary Organ System:** Respiratory; musculoskeletal (via transmitted orbiviruses)
 
 **Predilection site:** Exposed skin; cannot penetrate clothing
 
-**Identification tips:** Smallest blood-sucking fly; humped thorax with humeral pits; mottled wings held in scissor-like fashion at rest; long many-segmented antennae; nocturnal; swarms
+**Identification tips:** Smallest blood-sucking fly; humped thorax with humeral pits; mottled wings held scissor-like at rest; long many-segmented antennae; nocturnal; swarms
 
-**Carrier of:** Bluetongue virus (sheep); African Horse Sickness (AHS) virus (horses)
+**Related vector:** Culicoides bolitinos — also an efficient field vector of bluetongue and important in African horse sickness ecology in southern Africa
+
+**Carrier of:**
+
+- Bluetongue virus
+- African horse sickness virus
+- Equine encephalosis virus
+- Epizootic haemorrhagic disease virus
 
 **Clinical Signs:**
 
 - Biting stress and irritation from swarms
 
-- Clinical signs primarily from transmitted Bluetongue (sheep) and AHS (horses)
-
-- Bluetongue: fever, facial oedema, tongue cyanosis, coronitis, lameness
-
-- AHS: respiratory distress, oedema, high mortality in horses
-
-**Pathological signs:**
-
-- Integument: bite wounds; oedema and cyanosis of tongue and lips (Bluetongue)
-
-- Respiratory: pulmonary oedema (AHS)
-
-- Musculoskeletal: coronitis; lameness
-
-**Pathophysiology / Mechanism:**
-
-- Nocturnal feeding → ingests/inoculates Bluetongue virus or AHS virus → viraemia in host → endothelial damage → oedema, haemorrhage, necrosis of tongue, coronary band and muscles
+- Disease signs from transmitted viruses (bluetongue, AHS, EE, EHD, Akabane) — see disease entries
 
 **Diagnosis:**
 
-- Identification of midge vector in area
+- Identification of Culicoides activity in area
 
-- Virus isolation or PCR for Bluetongue / AHS virus
+- Virus isolation / PCR for suspected arbovirus
 
-- Pathology
+- Pathology of the viral disease

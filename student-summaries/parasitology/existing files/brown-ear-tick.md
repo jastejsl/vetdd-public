@@ -16,7 +16,7 @@
 
 **Predilection site:** Adults: ear, eyelids, horns, neck, tailbrush, anus; immatures: neck, dewlap, cheeks, eyelids, muzzle, ears
 
-**Carrier of:** *Theileria parva* (ECF / Corridor Disease); *Theileria taurotragi*
+**Carrier of:** *Theileria parva* (ECF / Corridor disease); *Theileria taurotragi*. Closely related *Rhipicephalus zambeziensis* is also an important T. parva vector in parts of the region.
 
 **Clinical Signs:**
 

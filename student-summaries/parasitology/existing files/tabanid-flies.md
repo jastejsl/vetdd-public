@@ -1,12 +1,16 @@
-**Common names:** Horse fly
+**Common names:** Horse flies; deer flies
 
 **Affects:** Cattle; horses; other livestock; humans
 
-**Causes:** Large wounds on skin made by cutting mouthparts - attracts more flies.
+**Identification tips:** Large stout flies; iridescent eyes; annulated third antennal segment; cutting-sponge mouthparts adapted for blood-feeding; painful bites that continue to seep blood
 
-**Identification tips:** Large stout flies; iridescent eyes; annulated third antennal segment; proboscis adapted for blood sucking.
+**Biology / importance:** Interrupted feeders — coarse mouthparts and painful bites cause flies to move between hosts, favouring **mechanical** transmission of pathogens. Larvae in wet habitats.
 
-**Mechanical vectors**
+**Mechanical vectors:**
+
+- *Anaplasma marginale* (bovine anaplasmosis / gallsickness)
+- Anthrax (*Bacillus anthracis*) and various other bacteria/rickettsias listed as tabanid-associated
+- Trypanosomes (e.g. mechanical roles discussed for some Trypanosoma spp., including T. theileri associations)
 
 **Signs:**
 
@@ -16,10 +20,4 @@
 
 - Biting stress and blood loss
 
-- Clinical signs from diseases
-
----
-
-This is simply a fly. Images will be added at a later stage to aid identification process in-app
-
-Please refer to “Carries” cards linked above for further details of diseases.
+- Clinical signs of mechanically transmitted diseases (especially anaplasmosis outbreaks when tabanids abundant)

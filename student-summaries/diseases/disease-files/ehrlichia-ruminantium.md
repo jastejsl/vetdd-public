@@ -1,45 +1,49 @@
-**Common names:** Heartwater
+**Common names:** Heartwater; waterhart (Afrik.); formerly Cowdria ruminantium
 
 **Affects:** Cattle; sheep; goats; some wild ruminants
 
 **Primary Organ System:** Nervous system
 
-**Secondary Organ System:** Cardiovascular; Haematological
+**Secondary Organ System:** Cardiovascular; Respiratory; Haematological
 
-**Identification tips:** 
+**Transmission:** Amblyomma ticks (Africa). In southern Africa principally Amblyomma hebraeum (bont tick); A. variegatum important elsewhere in Africa. Transstadial transmission; tick acquires infection from acutely ill hosts and transmits infective elementary bodies in subsequent stages.
+
+**Identification tips:**
 (Biphasic life cycle)
 
-- Elementary bodies (EB): small, 0.5–2.0 µm, extracellular infective forms. 
-
-- Reticulate bodies (RB): larger, 0.75–2.5 µm, intracellular, non-infective. 
-
-- Morulae (colonies) in cytoplasm of endothelial cells  - visible on Giemsa-stained brain smear.
+- Elementary bodies (EB): small, ~0.2–0.5 µm classically quoted for Ehrlichia; extracellular infective forms
+- Reticulate bodies (RB): larger intracellular replicative forms
+- Morulae (colonies) in cytoplasm of vascular endothelial cells — purple-blue with Giemsa on brain smear
 
 **Clinical Signs:**
 
-- Fever
+- Peracute, acute, subacute, or clinically inapparent forms
 
-- Neurological signs (from endothelial damage in CNS)
+- High fever; respiratory distress
 
-- Respiratory distress
+- Neurological signs (mild incoordination → hypersensitivity → convulsions) — especially cattle
 
-- Death (very high mortality)
+- Diarrhoea (sometimes profuse/haemorrhagic) may dominate, especially in some cattle breeds/ages
+
+- Death common in untreated clinically affected animals; high mortality
 
 **Pathological signs:**
 
-- Brain: Morulae of E. ruminantium in endothelial cells; oedema (heartwater)
+- Body cavities: Hydropericardium; hydrothorax; ascites (classic “heartwater” effusions)
 
-- Pericardium/pleural cavity: Hydropericardium; hydrothorax; ascites
+- Lungs / brain: Pulmonary and cerebral oedema
+
+- Brain smear: Morulae of E. ruminantium in capillary endothelial cells
 
 **Pathophysiology / Mechanism:**
 
-- Amblyomma tick feeds on acutely ill animal → EBs ingested → develop in tick gut cells + salivary glands → infective EBs transmitted to vertebrate host → infect vascular endothelial cells → binary fission (morulae) → cell lysis → oedema + neurological signs
+- Amblyomma tick feeds on acutely ill animal → EBs ingested → develop in tick gut and salivary glands → infective EBs transmitted to vertebrate → infect vascular endothelial cells → binary fission (morulae) → cell injury → increased vascular permeability → effusions, pulmonary/cerebral oedema, and nervous signs
 
 **Diagnosis:**
 
-- Pathology
+- Pathology (effusions + brain oedema highly suggestive)
 
-- Giemsa-stained brain smear (morulae in endothelial cells)
+- Giemsa-stained brain smear (morulae in endothelial cells) — still useful even with some putrefaction
 
 - Serology (IFAT, ELISA)
 

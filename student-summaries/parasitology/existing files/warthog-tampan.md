@@ -1,4 +1,4 @@
-**Latin name:** Ornithodoros porcinus 
+**Latin name:** Ornithodoros porcinus (Ornithodoros moubata complex / eyeless tampans)
 
 **Common names:** Warthog tampan
 

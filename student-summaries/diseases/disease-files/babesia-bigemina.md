@@ -6,7 +6,9 @@
 
 **Secondary Organ System:** Hepatic; Renal
 
-**Identification tips:** Paired pear-shaped merozoites forming acute angle; larger merozoites; 'paired form'. 
+**Identification tips:** “Large” Babesia — paired pear-shaped merozoites at an acute angle; can span full RBC diameter; “paired form”.
+
+**Transmission:** Transovarial. Vectors in southern Africa: Rhipicephalus (Boophilus) microplus, R. (B.) decoloratus, and Rhipicephalus evertsi evertsi. In Boophilus spp., nymphal and adult stages of the next generation transmit (not larvae). R. e. evertsi: nymphal stage only. Wider vector range than B. bovis → more widespread in the subcontinent.
 
 **Clinical Signs:**
 
@@ -16,9 +18,11 @@
 
 - Icterus
 
-- Haemoglobinuria 
+- Haemoglobinuria (redwater)
 
 - Inappetence; weakness; prostration
+
+- Cerebral babesiosis uncommon (compared to B. bovis)
 
 **Pathological signs:**
 
@@ -26,9 +30,11 @@
 
 - Spleen: Splenomegaly
 
+- Blood / urine: Haemolytic anaemia; haemoglobinuria
+
 **Pathophysiology / Mechanism:**
 
-- Tick injects sporozoites → RBC invasion → merogony (binary fission) → RBC lysis → intravascular haemolysis → haemoglobinaemia → haemoglobinuria (redwater) + icterus + anaemia
+- Infected tick (nymph/adult Boophilus, or R. e. evertsi nymph) injects sporozoites → RBC invasion → merogony (binary fission) → RBC lysis → intravascular haemolysis → haemoglobinaemia → haemoglobinuria (redwater) + icterus + anaemia
 
 **Diagnosis:**
 
@@ -38,6 +44,6 @@
 
 - Thin and thick blood smears; serological assays; PCR
 
-**Lab Findings**:
+**Lab Findings:**
 
 - Haemoglobinuria; haemoglobinaemia; anaemia on blood smear

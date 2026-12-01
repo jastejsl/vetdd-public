@@ -6,9 +6,10 @@
 
 **Secondary Organ System:** Nervous system (cerebral babesiosis)
 
-**Identification tips:** Paired piriform or club-shaped merozoites forming OBTUSE angle ('bow-tie'); smaller merozoites than B. bigemina. 
+**Identification tips:** “Small” Babesia (up to ~2 µm); paired piriform merozoites often at an obtuse (“bow-tie”) angle; smaller than B. bigemina.
 
-**Transmission:** Vector — adult ticks infected, larvae transmit.
+**Transmission:** Transovarial in one-host blue ticks. 
+Principal vector: Rhipicephalus microplus — engorging adults become infected; next-generation larvae transmit to cattle. Distribution of B. bovis therefore follows R. microplus.
 
 **Clinical Signs:**
 
@@ -18,18 +19,19 @@
 
 - Inappetence; weakness; prostration
 
-- Can cause cerebral babesiosis
+- Cerebral babesiosis: neurological signs (incoordination, mania, convulsions, coma) due to sequestration of parasitised RBCs in brain capillaries — more characteristic of B. bovis than B. bigemina
 
 **Pathological signs:**
 
-- Blood: Haemolytic anaemia; haemoglobinuria
+- Blood: Haemolytic anaemia; haemoglobinuria; haemoglobinaemia
 
-- Brain: Cerebral babesiosis (parasitised RBCs in brain capillaries) 
-  - [need feedback for specific signs]
+- Carcass: Icterus; splenomegaly; dark kidneys; haemoglobin-stained urine
+
+- Brain (cerebral form): Congestion; parasitised RBCs packed in cerebral capillaries on smear/histology
 
 **Pathophysiology / Mechanism:**
 
-- Tick larvae transmit sporozoites → RBC invasion → merogony → RBC lysis → intravascular haemolysis → redwater + icterus + anaemia; cytoadherence of parasitised RBCs in brain capillaries → cerebral babesiosis
+- Infected larval tick inoculates sporozoites → RBC invasion → merogony → RBC lysis → intravascular haemolysis → redwater + icterus + anaemia; cytoadherence/sequestration of parasitised RBCs in brain capillaries → cerebral babesiosis
 
 **Diagnosis:**
 
@@ -37,12 +39,12 @@
 
 - Pathology
 
-- Thin/thick blood smears
+- Thin/thick blood smears (Giemsa)
 
 - Serology
 
 - PCR
 
-**Lab Findings**:
+**Lab Findings:**
 
 - Haemoglobinuria; anaemia; haemoglobinaemia

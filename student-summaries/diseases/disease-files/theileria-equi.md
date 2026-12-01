@@ -1,20 +1,24 @@
-**Common names:** Equine piroplasmosis; Biliary fever
+**Common names:** Equine piroplasmosis; Equine babesiosis; Biliary fever
 
-**Affects:** Horses; donkeys; mules
+**Affects:** Horses; donkeys; mules; zebras
 
 **Primary Organ System:** Haematological
 
 **Secondary Organ System:** Reproductive; Renal
 
-**Identification tips:** Maltese cross (tetrad) formation in erythrocytes (characteristic)
+**Identification tips:** Small piroplasms (~1.5 µm); Maltese cross (tetrad) in erythrocytes is characteristic; higher parasitaemia than B. caballi.
+
+**Transmission:** Tick-borne. In South Africa the only confirmed vector is Rhipicephalus evertsi evertsi (two-host tick; transstadial transmission only). 
+
+Clinical cases more common in summer with adult tick activity. Transplacental transmission can cause abortion / neonatal disease.
 
 **Clinical Signs:**
 
-- Anaemia; icterus
+- Causes most clinical equine piroplasmosis cases in southern Africa (compared to usually milder B. caballi)
 
-- Ecchymoses
+- Anaemia; icterus; fever; weakness; ecchymoses
 
-- Abortion (sporadic; mare subclinical carrier; high parasitaemia in abortus + placenta)
+- Abortion (mare may be subclinical carrier; high parasitaemia in abortus/placenta)
 
 - Nephrosis in neonates
 
@@ -26,7 +30,7 @@
 
 **Pathophysiology / Mechanism:**
 
-- Tick bite → sporozoite invasion of lymphocytes + RBCs → merogony/schizogony → merozoites invade RBCs → piroplasms → haemolysis; transplacental transmission → abortion
+- Tick bite → sporozoites invade lymphocytes then RBCs → merogony/schizogony → merozoites invade RBCs → piroplasms → haemolysis; transplacental transmission → abortion / neonatal disease
 
 **Diagnosis:**
 
@@ -34,7 +38,7 @@
 
 - Pathology
 
-- Thick blood smear (Maltese cross)
+- Thick/thin blood smear (Maltese cross)
 
 - Serology
 

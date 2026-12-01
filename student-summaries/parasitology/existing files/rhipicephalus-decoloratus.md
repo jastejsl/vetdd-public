@@ -1,30 +1,26 @@
-**Latin name:** Rhipicephalus decoloratus
-
-**Common names:** African blue tick
+**Common names:** African blue tick; bloubosluis (Afrik.)
 
 **Affects:** Cattle; horses
 
-1-host tick affecting cattle and horses; adults found on side of body, shoulders, neck and dewlap; immatures in the ear.
+**Life cycle:** 1-host tick; distributed through most moister regions of South Africa except where replaced by R. (B.) microplus
 
 **Primary Organ System:** Haematopoietic
 
 **Secondary Organ System:** Integument
 
-**Predilection site:** Adults: side of body, shoulders, neck and dewlap; Immatures: ear
+**Predilection site:** Adults: side of body, shoulders, neck and dewlap; immatures: ear
 
-**Identification tips:** 1-host ixodid tick; blue-coloured engorged females; adults on lateral body; immatures in ear canal
+**Identification tips:** 1-host ixodid; blue-coloured engorged females; adults on lateral body; immatures in ear canal
 
 **Carrier of:** *Babesia bigemina*; *Anaplasma marginale*
 
+**Note:** Does **not** transmit *Babesia bovis* (Asiatic redwater follows R. microplus only). Circumstantially often the most important A. marginale vector where abundant.
+
 **Clinical Signs:**
 
-- Tick presence
+- Tick burden / irritation
 
-- Clinical signs primarily associated with transmitted pathogens (see *Babesia bigemina*, *Anaplasma marginale*)
-
-- Anaemia
-
-- Haemoglobinuria (redwater) when transmitting *B. bigemina*
+- Clinical signs primarily from transmitted pathogens (see *Babesia bigemina*, *Anaplasma marginale*) — anaemia; haemoglobinuria (redwater) with B. bigemina
 
 **Pathological signs:**
 
@@ -34,18 +30,12 @@
 
 **Pathophysiology / Mechanism:**
 
-- Tick feeds → inoculates *Babesia bigemina* or *Anaplasma marginale* → intraerythrocytic parasitism → haemolysis and anaemia
+- Tick feeds → inoculates *Babesia bigemina* (nymph/adult of next generation) or *Anaplasma marginale* → intraerythrocytic infection → anaemia (± haemoglobinuria with Babesia)
 
 **Diagnosis:**
 
 - Clinical Signs
 
-- Pathology
-
-- Identification of 1-host tick on cattle/horses
+- Identification of 1-host blue tick on cattle/horses
 
 - Blood smears for *Babesia* or *Anaplasma*
-
-**Lab Findings**:
-
-- Blood smear: intraerythrocytic piroplasms (*Babesia bigemina*); marginal bodies (*Anaplasma marginale*)

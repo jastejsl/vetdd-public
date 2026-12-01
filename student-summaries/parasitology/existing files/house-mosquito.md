@@ -1,4 +1,4 @@
-**Caused by:** Culex spp.
+**Caused by / genus:** Culex spp. (house mosquitoes)
 
 **Common names:** Mosquito; house mosquito
 
@@ -8,18 +8,16 @@
 
 **Predilection site:** Exposed skin
 
-**Identification tips:** Short female palps; long male palps; body parallel to surface; raft-shaped egg mass; larvae with siphon tube at 45° to surface; long narrow respiratory trumpets; requires constant water supply for prevalance.
+**Identification tips:** Short female palps; long male palps; body held parallel to surface; raft-shaped egg mass; larvae with siphon at ~45° to surface; require more permanent/standing water for breeding
+
+**Veterinary importance:**
+
+- Biological vectors / isolations of arboviruses including West Nile virus and related flaviviruses
+- Involved with Rift Valley fever and Wesselsbron virus cycles (with Aedes); multiple Culex spp. yield virus isolations in Africa
+- Potential mechanical role in anaplasmosis alongside other biting insects
 
 **Signs:**
 
 - Biting stress and irritation
 
-- Toxins can kill few day-old lambs
-
-- Clinical signs from carried diseases
-
----
-
-This is simply a mosquito. Images will be added at a later stage to aid identification process in-app
-
-Please refer to “Carries” cards linked above for further details of diseases.
+- Disease signs from transmitted arboviruses (see West Nile, Rift Valley fever, Wesselsbron entries)

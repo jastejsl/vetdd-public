@@ -1,49 +1,51 @@
 **Common names:** Dourine
 
-**Affects:** Horses; mules; donkeys
+**Affects:** Horses; mules; donkeys (often subclinical or mild in donkeys/mules)
 
 **Primary Organ System:** Reproductive
 
 **Secondary Organ System:** Nervous system; Integument
 
-**Identification tips:** Monomorphic; 15–34 µm long; kinetoplast subterminal; undulating membrane well developed; substantial free flagellum; difficult to distinguish from T. brucei; identical to T. evansi. 
+**Transmission:** True venereal disease — genital contact at coitus (stallion ↔ mare); no arthropod vector required. Can be transmitted experimentally by large-volume blood inoculation. Subclinical carriers common and often introduce infection into a herd.
+
+**Identification tips:** Monomorphic; 15–34 µm long; kinetoplast subterminal; undulating membrane well developed; substantial free flagellum; difficult to distinguish morphologically from T. brucei; identical to T. evansi.
 
 **Clinical Signs:**
 
-- Waxing and waning clinical signs
+- Incubation often weeks to months; waxing and waning course; moderate anaemia common
 
-- Anaemia
+- Many animals asymptomatic carriers (remain seropositive and infectious for years); stress may precipitate signs
 
-Acute:
+Acute / oedematous form:
 
-- Phase I: Oedema of genitalia; discharge from urethra and vagina; low recurrent fever; progressive oedema
+- Phase I: Non-painful oedema of genitalia (sheath, glans, penis, scrotum in stallions; vulva in mares); urethral/vaginal discharge; low recurrent fever; oedema may extend to perineum, ventral abdomen and thorax and recur over weeks–months
 
-- Phase II: Raised urticarial skin plaques (PATHOGNOMONIC) over the ribs); progressive weight loss; muscle atrophy
+- Phase II: Raised urticarial skin plaques over the ribs (pathognomonic “dollar spots”); progressive weight loss; muscle atrophy
 
-- Phase III: Incoordination → ataxia → paralysis (NS involvement)
+- Phase III (nervous form): Incoordination → ataxia → paralysis; sequel to oedematous form and invariably fatal
 
 **Pathological signs:**
 
-- Derms: Oedematous plaques; peripheral oedema
+- Integument (Skin): Oedematous plaques; peripheral oedema
 
-- Reproductive: 
+- Reproductive:
   - Stallion — enlarged scrotum, sheath, testicular tunica
   - Mare — enlarged vulva, vaginal mucosa, uterus, urinary bladder, mammary glands
 
-- Peripheral nerves:  cachexia; muscular hypotrophy
+- Peripheral nerves / carcass: Cachexia; muscular hypotrophy
 
-- Lymph nodes: Enlarged lnn. in abdominal cavity
+- Lymph nodes: Enlarged abdominal lymph nodes
 
 **Pathophysiology / Mechanism:**
 
-- Venereal transmission at coitus → proliferation in genital tract → parasitaemia → immune-mediated tissue damage → vasculitis and oedema of genitalia → urticarial skin plaques → NS involvement → paralysis
+- Venereal deposition on genital mucosa at coitus → local proliferation in genital tract → parasitaemia → immune-mediated tissue damage → vasculitis and genital oedema → urticarial skin plaques → CNS involvement → paralysis
 
 **Diagnosis:**
 
-- Clinical Signs
+- Clinical Signs (genital oedema + rib plaques highly suggestive)
 
 - Pathology
 
-- Serology: Complement Fixation Test (OIE-prescribed for international trade); ELISA; IFAT
+- Serology: Complement Fixation Test (OIE-prescribed for international trade); ELISA; IFAT — required to detect subclinical carriers
 
 **Notifiable / Controlled Disease:** yes

@@ -1,6 +1,8 @@
-**Caused by:** Chlamydophila abortus
+**Caused by:** Chlamydophila abortus (abortion strains). 
 
-**Common names:** Enzootic abortion of ewes (EAE); Ovine enzootic abortion (OEA)
+Related livestock syndromes (enteritis, pneumonia, arthritis, conjunctivitis, encephalomyelitis) more often involve Chlamydophila pecorum — usually sporadic in young animals.
+
+**Common names:** Enzootic abortion of ewes (EAE); Ovine enzootic abortion (OEA); epizootic abortion of ewes
 
 **Affects:** Sheep (primary), goats, cattle, humans (zoonotic)
 
@@ -8,7 +10,7 @@
 
 **Secondary Organ System:** Lymphoid (latent infection in lymphoid tissues)
 
-**Transmission:** Faecal-oral route (primary); aerosol; close contact; arthropods; large numbers shed during abortion/parturition via placenta, uterine discharges, faeces
+**Transmission:** Oral route is primary for most strains; aerosol and close contact; large numbers shed during abortion/parturition via placenta, uterine discharges, faeces
 
 **Clinical Signs:**
 

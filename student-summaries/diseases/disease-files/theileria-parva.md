@@ -1,36 +1,40 @@
-**Common names:** East Coast Fever (ECF); Corridor disease
+**Common names:** East Coast fever (ECF); Corridor disease; Zimbabwe theileriosis / January disease; Turning sickness (nervous form)
 
-**Affects:** Cattle; African buffalo (reservoir, subclinical)
+**Affects:** Cattle; African buffalo (reservoir; usually subclinical)
 
-Three forms: 
+Three related syndromes:
 
-1. ECF (cattle-associated T. parva) - eradicated in SA.
+1. ECF (cattle-associated T. parva) — historically severe; eradicated in South Africa
+2. Corridor disease (buffalo-associated T. parva) — present in SA; buffalo reservoir; cattle mortality often >90%
+3. Zimbabwe theileriosis / January disease (T. parva bovis; cattle-associated)
 
-1. Corridor disease (buffalo-associated T. parva) - present in SA, buffalo is reservoir
+**Primary Organ Systems:** Lymphatic; Haematological
 
-1. January disease/Zimbabwe theileriosis (cattle-associated T. parva bovis). 
+**Secondary Organ System:** Respiratory; Nervous (turning sickness)
 
-**Primary Organ Systems:** Haematological; Lymphatic
-
-**Identification tips:** Transforming spp.; schizonts in lymphocytes (lymphoproliferation/clonal expansion); piroplasms in RBCs; vectors: Rhipicephalus appendiculatus (brown ear tick) + R. zambeziensis; transstadial transmission.
+**Identification tips:** Transforming Theileria — schizonts (“Koch’s blue bodies”) in lymphoblasts; piroplasms in RBCs. Vectors: Rhipicephalus appendiculatus (brown ear tick) and R. zambeziensis; transstadial transmission. Sporozoites inoculated as tick feeds → enter lymphocytes.
 
 **Clinical Signs:**
 
-- Fever; lymphadenopathy; anaemia
+- Fever; lymphadenopathy; anorexia; severe weight loss; weakness; death
 
-- Severe weight loss; weakness; death
+- Respiratory distress (pulmonary involvement common in fatal ECF)
 
-- Corridor disease: Mortality above 90%
+- Corridor disease: hyperacute course; very high mortality in susceptible cattle
+
+- Turning sickness: circling / neurological signs associated with parasitised cells in CNS vessels
 
 **Pathological signs:**
 
-- Lymph nodes: Massive lymphoproliferation
+- Lymph nodes / lymphoid tissues: Massive lymphoproliferation; schizont-infected lymphoblasts throughout nodes, spleen, Peyer’s patches and lymphoid aggregates in organs
 
-- Blood: Anaemia
+- Lungs: Pulmonary oedema / interstitial pneumonia in many fatal cases
+
+- Blood: Anaemia (variable); piroplasms in RBCs; schizonts in circulating lymphoblasts
 
 **Pathophysiology / Mechanism:**
 
-- Tick (R. appendiculatus) injects sporozoites → schizogony in lymphocytes → lymphoproliferation (clonal expansion of infected lymphoblasts) → merogony → merozoites invade RBCs → piroplasms; buffalo reservoir subclinical
+- Infected R. appendiculatus (or R. zambeziensis) inoculates sporozoites → invade lymphocytes → macro- then microschizonts → infected lymphoblasts proliferate clonally and metastasise → microschizonts release merozoites → invade RBCs as piroplasms; buffalo act as subclinical reservoirs for Corridor disease strains
 
 **Diagnosis:**
 
@@ -38,9 +42,9 @@ Three forms:
 
 - Pathology
 
-- Blood smear (piroplasms)
+- Lymph node impression smears / biopsy (schizonts)
 
-- Lymph node biopsy (schizonts)
+- Blood smear (piroplasms ± circulating schizonts)
 
 - Serology
 

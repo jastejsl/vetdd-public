@@ -1,35 +1,37 @@
-**Primary Organ System:** Cardiovascular / CNS
+**Latin name:** Amblyomma variegatum
+
+**Affects:** Cattle; sheep; goats; other ruminants (tropical Africa; also established on some Caribbean islands)
+
+**Life cycle:** 3-host ornate Amblyomma
+
+**Primary Organ System:** Cardiovascular / CNS (via heartwater)
 
 **Secondary Organ System:** Integument
 
-**Identification tips:** 3-host ornate bont tick; tropical distribution; colourful scutal markings; vectors multiple pathogens
+**Identification tips:** 3-host ornate bont tick; tropical distribution; colourful scutal markings; long mouthparts
 
-**Carrier of:** Ehrlichia ruminantium (Heartwater); Dermatophilus congolensis
+**Carrier of:** *Ehrlichia ruminantium* (heartwater); associated with spread of *Dermatophilus congolensis* (dermatophilosis)
 
 **Clinical Signs:**
 
-Clinical signs from transmitted agents
+- From heartwater: fever, neurological signs, hydropericardium / hydrothorax
 
-- Heartwater: fever, neurological signs, hydropericardium
+- From dermatophilosis: crusty “rain rot” skin lesions
 
-- Dermatophilus congolensis: dermatophilosis (rain rot)
+- Local abscessation at attachment sites
 
 **Pathological signs:**
 
-- Cardiovascular: hydropericardium (Heartwater)
+- Cardiovascular: hydropericardium (heartwater)
 
-- Integument: crusty skin lesions (Dermatophilus congolensis)
+- Integument: crusty skin lesions (dermatophilosis); attachment wounds
 
 **Pathophysiology / Mechanism:**
 
-- Tick feeds → inoculates E. ruminantium → endothelial cell infection → vasculitis → hydropericardium and neurological signs;
-
-- Similar pathophysiology for Dermatophilus congolensis
+- Tick feeds → inoculates E. ruminantium → endothelial infection → vasculitis → effusions and neurological signs; mouthpart wounds and concurrent dermatophilosis damage skin
 
 **Diagnosis:**
 
-- Clinical Signs
+- Identification of A. variegatum
 
-- Pathology
-
-- Identification of tropical bont tick
+- Heartwater / dermatophilosis diagnostics as indicated

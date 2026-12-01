@@ -1,3 +1,5 @@
+**Latin name:** Amblyomma marmoreum
+
 **Affects:** Tortoises; reptiles
 
 **Primary Organ System:** Integument

@@ -1,32 +1,40 @@
-**Common names:** Bovine anaplasmosis
+**Common names:** Bovine anaplasmosis; Gallsickness; Galsiekte (Afrik.)
 
-**Affects:** Cattle; some wild ruminants
+**Affects:** Cattle; some wild ruminants; sheep/goats may develop latent infection under some circumstances
 
 **Primary Organ System:** Haematological
 
-**Predilection site:** Erythrocytes (obligate intracellular; situated at or near the MARGIN of the erythrocyte)
+**Predilection site:** Erythrocytes (obligate intracellular; most inclusions at or near the margin of the RBC)
 
-**Identification tips:** 
+**Identification tips:** Round basophilic inclusion at the margin of the erythrocyte on Giemsa smear.
 
-Round; situated at MARGIN of erythrocyte. 
+**Transmission:**
 
-**Transmission:** Vectors as listed above; Iatrogenic; In utero.
+- Biological (ixodid ticks; in South Africa):
+    - Rhipicephalus (Boophilus) decoloratus
+    - R. microplus
+    - R. evertsi evertsi
+    - R. simus
+    - Hyalomma marginatum rufipes
+- Mechanical: Tabanids, mosquitoes, Stomoxys / biting flies; iatrogenic (needles)
+- In utero transmission recorded
 
 **Clinical Signs:**
 
-- Reduced weight gain; reduced milk production
+- Susceptibility to severe disease increases with age; calves often relatively resistant
 
-- Abortion
+- Fever; progressive anaemia; icterus (gallsickness)
 
-- Mortality in severe cases
+- Reduced weight gain / milk yield; abortion; death in severe cases
 
 **Pathological signs:**
 
-- Blood: Anaemia (intracellular inclusion bodies in RBCs)
+- Blood profile: Anaemia; icterus; thin watery blood; inclusions in RBCs on smear
+- Splenomegaly
 
 **Pathophysiology / Mechanism:**
 
-- Dense form (infective) inoculated by tick → invades erythrocytes → reticulate form replicates by binary fission in inclusion body (morula) → dense forms released → re-infect RBCs → progressive haemolytic anaemia
+- Infective dense forms inoculated by tick (or mechanically) → invade erythrocytes → reticulate forms replicate by binary fission in inclusion bodies → dense forms released → re-infect RBCs → immune-mediated erythrophagocytosis → progressive extravascular haemolytic anaemia (not classic intravascular “redwater”)
 
 **Diagnosis:**
 
@@ -34,7 +42,7 @@ Round; situated at MARGIN of erythrocyte.
 
 - Pathology
 
-- Giemsa-stained blood smear (inclusions at RBC margin); thick blood smear
+- Giemsa-stained thin/thick blood smear (marginal inclusions)
 
 - Serology
 

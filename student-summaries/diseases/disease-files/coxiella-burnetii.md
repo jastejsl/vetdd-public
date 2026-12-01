@@ -1,21 +1,22 @@
-**Common names:** Q fever (in humans)
+**Common names:** Q fever (disease name in humans; livestock often subclinical except reproductive loss)
 
-**Affects:** Sheep, goats, cattle, dogs, cats, birds, reptiles, arthropods, humans (zoonotic)
+**Affects:** Sheep, goats, cattle, dogs, cats, birds, reptiles, arthropods/ticks, humans (zoonotic).   
+Worldwide except notably New Zealand.
 
 **Primary Organ System:** Reproductive
 
-**Transmission:** Primarily by inhalation (aerosol from placenta, uterine discharges, vaginal fluid); large numbers shed during abortion/parturition in placenta, faeces, urine, milk; ticks play a minor role
+**Transmission:** Principally inhalation of infected aerosols from periparturient fluids/placenta (a single organism can infect). Large numbers shed at abortion/parturition in placenta, faeces, urine, milk. 
+
+Ticks: >40 species naturally infected; tick bites more important in wildlife cycles than in livestock↔human spread; heavy shedding in tick faeces can contaminate hides/wool → dust/aerosol. 
+
+Person-to-person rare (transplacental, transfusion, autopsy; sexual transmission reported).
 
 **Clinical Signs:**
 
 - Abortion, premature births, stillbirths, weak offspring
-
 - Transient fever
-
 - Sheep/goats: epidemic and sporadic abortions
-
 - Cattle: sporadic abortions only
-
 - Dogs/cats: stillbirths and weak offspring
 
 **Pathological signs:**
@@ -24,26 +25,17 @@
 
 **Pathophysiology / Mechanism:**
 
-- Inhalation of aerosol → bacteria targets monocytes and macrophages → bacteraemia → hormonal changes during pregnancy trigger mass replication → placentitis → abortion/premature births/stillbirths
+- Inhalation of aerosol → bacteria target monocytes/macrophages → bacteraemia → massive replication in placenta in late pregnancy → placentitis → abortion/premature births/stillbirths
 
 **Diagnosis:**
 
 - Clinical Signs
-
-- Pathology
-
-- Necropsy of necrotic placentitis
-
+- Pathology (necrotic placentitis)
 - PCR
-
-- Immunohistochemistry
-
-- In situ hybridization
-
+- Immunohistochemistry / in situ hybridisation
 - Histochemical stains
-
-- Isolation by culture not routine (poor sensitivity and risk to lab workers)
+- Isolation by culture not routine (poor sensitivity; laboratory hazard)
 
 **Zoonosis:** yes
 
-Q fever in humans: flu-like illness, atypical pneumonia, atypical hepatitis; chronic Q fever: endocarditis, chronic fatigue syndrome; infection through inhalation or ingestion of infected dairy products
+Q fever in humans: flu-like illness, atypical pneumonia, hepatitis; chronic Q fever — endocarditis, chronic fatigue; infection via inhalation or contaminated dairy products.

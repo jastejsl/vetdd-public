@@ -13,7 +13,7 @@ For the neat layout & navigation of this repo, please visit the following URL: h
 This repository serves two purposes:
 
 1. An open and ungated feedback system to process feedback for VetDD.
-2. A layer whereby important documents such as the Privacy Policy and Terms of Service are hosted.
+2. A layer whereby all the entries in VetDD can be accessed as individual files - thereby enabling anyone in the public to leverage this information as they please.
 
 Supplementary benefits such as build logs, notes etc are secondary to the nature of this repository’s main two purposes.
 

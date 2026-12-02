@@ -2,7 +2,9 @@
 
 I would like to extend a special thanks to Gitbook for allowing VetDD’s documentation & feedback repo to be hosted under their Community Plan. 
 
-For the neat layout & navigation of this repo, please visit the following URL: https://vetdd.org/feedback  
+For the neat layout & navigation of this repo, please visit the following URL: https://vetdd.org/docs  
+
+**Agents:** start in [`agents/`](agents/README.md). Read the rules under [`agents/rules/`](agents/rules/) first (`contributing`, `content-standards`, `commit-messages`), then follow the matching skill in [`agents/skills/`](agents/skills/) — [`edit-existing-entry`](agents/skills/edit-existing-entry/SKILL.md) to change cards that already exist, or [`create-new-entry`](agents/skills/create-new-entry/SKILL.md) to add a missing one. Work on a fork and open a pull request.
 
 ---
 
@@ -19,7 +21,7 @@ Supplementary benefits such as build logs, notes etc are secondary to the nature
 
 ## To submit feedback
 
-The feedback process has been detailed in full via the Gitbook hosted page(s) here: https://vetdd.org/feedback/feedback-process/edit-existing-entries
+The feedback process has been detailed in full via the Gitbook hosted page(s) here: https://vetdd.org/docs/feedback-process/edit-existing-entries
 
 As a summary;
 
@@ -70,7 +72,7 @@ As a summary;
 
 ## To create a new entry
 
-The feedback process has been detailed in full via the Gitbook hosted page(s) here: https://vetdd.org/feedback/feedback-process/create-a-new-entry
+The feedback process has been detailed in full via the Gitbook hosted page(s) here: https://vetdd.org/docs/feedback-process/create-a-new-entry
 
 As a summary;
 
